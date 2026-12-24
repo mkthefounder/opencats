@@ -1,0 +1,15 @@
+/* Resume text keeps a useful reading area alongside the candidate fields. */
+textarea.documentViewer {
+    min-height: 32rem;
+    height: 100%;
+}
+
+/* The legacy review grid copies these hidden source cells into its visible rows. */
+span.hiddenDataColumn {
+    display: none;
+}
+
+/* gridBrowse assigns these classes when the review window scrolls. */
+td.dataColumnOdd {
+    background-color: var(--bs-tertiary-bg);
+}

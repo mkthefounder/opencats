@@ -1,0 +1,14 @@
+Options -ExecCGI -Indexes
+
+# Uploaded files in this directory are processed on the server.
+
+# For Apache 2.4 and later (using mod_authz_core): deny all requests to this directory.
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+
+# For older Apache versions or when mod_authz_core is not available: use the legacy access control syntax to deny all requests to this directory.
+<IfModule !mod_authz_core.c>
+    Order deny,allow
+    Deny from all
+</IfModule>
